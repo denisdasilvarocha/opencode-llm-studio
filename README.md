@@ -51,11 +51,7 @@ opencode plugin remove github:denisdasilvarocha/opencode-llm-studio#main
 
 ## Usage
 
-Add `#variant` to the model name:
-
-```sh
-opencode run --model "lmstudio/meta/muse-glimmer-1.5#low" "What is 17*23?"
-```
+Run `/models` in OpenCode. Your LM Studio models now show up with their reasoning efforts.
 
 LM Studio options map to variants like this:
 
