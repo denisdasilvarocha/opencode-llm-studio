@@ -1,0 +1,38 @@
+{
+  "name": "opencode-llm-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenCode plugin that adds LM Studio reasoning options as model variants",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "lm-studio",
+    "local-llm",
+    "reasoning"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/denisdasilvarocha/opencode-llm-studio.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
